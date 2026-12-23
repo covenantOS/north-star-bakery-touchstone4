@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>North Star Bakery - Products</title>
+</head>
+<body>
+  <header>
+    <img src="bakery-logo_c.png" alt="North Star Bakery logo with a loaf of bread and wheat" width="150">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Our Products</h1>
+    <p>All of our breads, pastries, and cakes are baked fresh in our bakery. Below are our product categories and price ranges. We do not have online checkout, so please call us or use our <a href="contact.html">contact form</a> to place a pre-order.</p>
+    <img src="bakery-bread_c.png" alt="Fresh loaves of bread on display at North Star Bakery" width="300" height="300">
+
+    <section class="preorder" aria-labelledby="list-heading">
+      <h2 id="list-heading">My Pre-Order List</h2>
+      <p id="list-status">Your list is empty. Add items from the menu below.</p>
+      <ul id="preorder-items"></ul>
+      <button type="button" id="clear-list">Clear List</button>
+      <p><a href="contact.html">Continue to the pre-order form</a></p>
+    </section>
+
+    <h2>Breads</h2>
+    <ul class="cards">
+      <li><strong>Signature Loaf</strong> - naturally leavened country sourdough, $8 to $10 <button type="button" class="add-btn" data-id="signature-loaf">Add to Pre-Order List</button></li>
+      <li><strong>Country Sourdough</strong> - mild tangy flavor, $7 to $9 <button type="button" class="add-btn" data-id="country-sourdough">Add to Pre-Order List</button></li>
+      <li><strong>Whole Wheat Loaf</strong> - made with local honey, $6 to $7 <button type="button" class="add-btn" data-id="whole-wheat">Add to Pre-Order List</button></li>
+      <li><strong>Baguette</strong> - crisp crust and soft center, $4 to $5 <button type="button" class="add-btn" data-id="baguette">Add to Pre-Order List</button></li>
+    </ul>
+    <figure>
+      <img src="bakery-signature-loaf_c.png" alt="A round, crusty Signature Loaf resting on a white cloth" width="300" height="300">
+      <figcaption>Our Signature Loaf is baked fresh every morning. It is a crusty country sourdough and our most popular bread.</figcaption>
+    </figure>
+
+    <h2>Pastries</h2>
+    <ul class="cards">
+      <li><strong>Butter Croissant</strong> - flaky and golden, $3 to $4 <button type="button" class="add-btn" data-id="butter-croissant">Add to Pre-Order List</button></li>
+      <li><strong>Cinnamon Roll</strong> - topped with cream cheese icing, $4 to $5 <button type="button" class="add-btn" data-id="cinnamon-roll">Add to Pre-Order List</button></li>
+      <li><strong>Fruit Danish</strong> - made with seasonal fruit, $4 <button type="button" class="add-btn" data-id="fruit-danish">Add to Pre-Order List</button></li>
+      <li><strong>Cookie Box</strong> - an assortment of our cookies, $12 to $18 <button type="button" class="add-btn" data-id="cookie-box">Add to Pre-Order List</button></li>
+      <li><strong>Pastry Tray</strong> - a mix of pastries for events, $40 to $60 <button type="button" class="add-btn" data-id="pastry-tray">Add to Pre-Order List</button></li>
+    </ul>
+
+    <h2>Cakes</h2>
+    <ul class="cards">
+      <li><strong>Six-Inch Layer Cake</strong> - serves 6 to 8 people, $35 to $45 <button type="button" class="add-btn" data-id="six-inch-cake">Add to Pre-Order List</button></li>
+      <li><strong>Eight-Inch Layer Cake</strong> - serves 12 to 16 people, $50 to $65 <button type="button" class="add-btn" data-id="eight-inch-cake">Add to Pre-Order List</button></li>
+      <li><strong>Cupcakes</strong> - sold by the dozen, $30 to $36 <button type="button" class="add-btn" data-id="cupcakes">Add to Pre-Order List</button></li>
+      <li><strong>Custom Tiered Cake</strong> - for weddings and large events, starting at $120 <button type="button" class="add-btn" data-id="tiered-cake">Add to Pre-Order List</button></li>
+    </ul>
+
+    <h2>How to Order</h2>
+    <p>These prices are ranges and may change based on size and season. To reserve items for pickup, fill out the form on our <a href="contact.html">Contact Us page</a> or call us at (651) 555-0142.</p>
+  </main>
+
+  <footer>
+    <p>North Star Bakery | 214 Main Street South, Stillwater, MN 55082</p>
+    <p>Phone: (651) 555-0142 | Email: hello@northstarbakery.com</p>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
